@@ -1,5 +1,7 @@
 # SafeSchool CORS
 
+**Live App:** [https://safeschool-cors-xw5uedsr6jg5jzmbniqgdc.streamlit.app/](https://safeschool-cors-xw5uedsr6jg5jzmbniqgdc.streamlit.app/)
+
 **Evacuation Planning & Disaster Preparedness for Schools using CORS and Geospatial Routing**
 
 > **Disclaimer:** All hazard zones, exposure levels, evacuation routes, and CORS displacement alerts in this repository use synthetic sample data for **demonstration purposes only**. They do not constitute an official hazard assessment or emergency evacuation plan.
