@@ -1,11 +1,11 @@
-school_id,name,district,state,latitude,longitude,student_count,assembly_point_id
-SCH001,Riverbend Government High School,Narmada Valley,Gujarat,21.3350,72.7510,420,AP01
-SCH002,Greenfield Primary School,Narmada Valley,Gujarat,21.3415,72.7580,210,AP01
-SCH003,Hilltop Public School,Narmada Valley,Gujarat,21.3480,72.7650,350,AP02
-SCH004,Sunrise Vidyalaya,Narmada Valley,Gujarat,21.3290,72.7620,280,AP02
-SCH005,Westbank Middle School,Narmada Valley,Gujarat,21.3320,72.7430,195,AP03
-SCH006,Kaveri Model School,Narmada Valley,Gujarat,21.3520,72.7490,310,AP03
-SCH007,Eastside Secondary School,Narmada Valley,Gujarat,21.3385,72.7710,460,AP04
-SCH008,Bridgeview Academy,Narmada Valley,Gujarat,21.3250,72.7540,175,AP04
-SCH009,Valley Crest School,Narmada Valley,Gujarat,21.3450,72.7410,240,AP03
-SCH010,Central Town High School,Narmada Valley,Gujarat,21.3370,72.7560,510,AP01
+school_id,name,district,state,latitude,longitude,student_count,assembly_point_id,coord_source
+SCH001,ZPHS Narasaraopet Town,Palnadu,Andhra Pradesh,16.2348,80.0493,520,AP01,CORS
+SCH002,Municipal High School Prakash Nagar,Palnadu,Andhra Pradesh,16.2410,80.0535,380,AP01,CORS
+SCH003,Sri Venkateswara Public School,Palnadu,Andhra Pradesh,16.2465,80.0610,410,AP02,manual
+SCH004,St. Josephs High School,Palnadu,Andhra Pradesh,16.2295,80.0575,460,AP02,CORS
+SCH005,Bapuji Nagar Primary School,Palnadu,Andhra Pradesh,16.2315,80.0410,215,AP03,manual
+SCH006,Kothapet Government School,Palnadu,Andhra Pradesh,16.2480,80.0450,330,AP03,CORS
+SCH007,Ramireddypet ZP High School,Palnadu,Andhra Pradesh,16.2385,80.0655,490,AP04,CORS
+SCH008,Sattenapalli Road Model School,Palnadu,Andhra Pradesh,16.2260,80.0480,275,AP04,manual
+SCH009,Arundelpet Upper Primary School,Palnadu,Andhra Pradesh,16.2440,80.0390,260,AP03,CORS
+SCH010,Palnadu Central Vidyalaya,Palnadu,Andhra Pradesh,16.2365,80.0520,540,AP01,CORS

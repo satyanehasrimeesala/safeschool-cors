@@ -5,17 +5,17 @@
       "type": "Feature",
       "properties": {
         "zone_id": "HZ01",
-        "name": "Riverbend Floodplain",
+        "name": "Bapuji Nagar Low-Lying Flood Zone",
         "hazard_type": "flood"
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [[
-          [72.7420, 21.3300],
-          [72.7530, 21.3300],
-          [72.7530, 21.3380],
-          [72.7420, 21.3380],
-          [72.7420, 21.3300]
+          [80.0390, 16.2290],
+          [80.0470, 16.2290],
+          [80.0470, 16.2360],
+          [80.0390, 16.2360],
+          [80.0390, 16.2290]
         ]]
       }
     },
@@ -23,17 +23,17 @@
       "type": "Feature",
       "properties": {
         "zone_id": "HZ02",
-        "name": "Hilltop Slope Instability",
+        "name": "Eastern Slope Instability Zone",
         "hazard_type": "landslide"
       },
       "geometry": {
         "type": "Polygon",
         "coordinates": [[
-          [72.7620, 21.3450],
-          [72.7700, 21.3450],
-          [72.7700, 21.3510],
-          [72.7620, 21.3510],
-          [72.7620, 21.3450]
+          [80.0590, 16.2440],
+          [80.0660, 16.2440],
+          [80.0660, 16.2500],
+          [80.0590, 16.2500],
+          [80.0590, 16.2440]
         ]]
       }
     }
