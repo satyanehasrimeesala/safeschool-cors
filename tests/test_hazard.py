@@ -14,8 +14,8 @@ def test_load_hazard_zones():
 
 def test_classify_exposure_levels():
     zones = load_hazard_zones(SAMPLE_DIR / "hazard_zones.geojson")
-    assert classify_exposure(21.3340, 72.7470, zones) == "High"   # Inside flood zone
-    assert classify_exposure(21.3200, 72.7200, zones) == "Low"    # Far away
+    assert classify_exposure(16.2320, 80.0430, zones) == "High"   # Inside Narasaraopet flood zone
+    assert classify_exposure(16.2000, 80.0000, zones) == "Low"    # Far away
 
 
 def test_add_exposure_column():
