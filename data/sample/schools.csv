@@ -1,0 +1,11 @@
+school_id,name,district,state,latitude,longitude,student_count,assembly_point_id
+SCH001,Riverbend Government High School,Narmada Valley,Gujarat,21.3350,72.7510,420,AP01
+SCH002,Greenfield Primary School,Narmada Valley,Gujarat,21.3415,72.7580,210,AP01
+SCH003,Hilltop Public School,Narmada Valley,Gujarat,21.3480,72.7650,350,AP02
+SCH004,Sunrise Vidyalaya,Narmada Valley,Gujarat,21.3290,72.7620,280,AP02
+SCH005,Westbank Middle School,Narmada Valley,Gujarat,21.3320,72.7430,195,AP03
+SCH006,Kaveri Model School,Narmada Valley,Gujarat,21.3520,72.7490,310,AP03
+SCH007,Eastside Secondary School,Narmada Valley,Gujarat,21.3385,72.7710,460,AP04
+SCH008,Bridgeview Academy,Narmada Valley,Gujarat,21.3250,72.7540,175,AP04
+SCH009,Valley Crest School,Narmada Valley,Gujarat,21.3450,72.7410,240,AP03
+SCH010,Central Town High School,Narmada Valley,Gujarat,21.3370,72.7560,510,AP01

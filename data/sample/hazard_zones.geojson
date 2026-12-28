@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "HZ01",
+        "name": "Riverbend Floodplain",
+        "hazard_type": "flood"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [72.7420, 21.3300],
+          [72.7530, 21.3300],
+          [72.7530, 21.3380],
+          [72.7420, 21.3380],
+          [72.7420, 21.3300]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "HZ02",
+        "name": "Hilltop Slope Instability",
+        "hazard_type": "landslide"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [72.7620, 21.3450],
+          [72.7700, 21.3450],
+          [72.7700, 21.3510],
+          [72.7620, 21.3510],
+          [72.7620, 21.3450]
+        ]]
+      }
+    }
+  ]
+}

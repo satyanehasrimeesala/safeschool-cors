@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+geopandas
+shapely
+folium
+streamlit-folium
+osmnx
+networkx
+georinex
+hatanaka
+pytest
+python-dotenv

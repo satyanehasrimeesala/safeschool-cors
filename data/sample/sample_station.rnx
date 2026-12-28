@@ -1,0 +1,13 @@
+     3.04           OBSERVATION DATA    M                   RINEX VERSION / TYPE
+SafeSchool CORS     Demo                20261201 000000 UTC PGM / RUN BY / DATE
+CORS_DEMO                                                   MARKER NAME
+  1234567.0000  5678901.0000  2345678.0000                  APPROX POSITION XYZ
+        0.0000        0.0000        0.0000                  ANTENNA: DELTA H/E/N
+G    1 C1C                                                  SYS / # / OBS TYPES
+  2026    12     1     0     0    0.0000000     GPS         TIME OF FIRST OBS
+  2026    12     1     0     5    0.0000000     GPS         TIME OF LAST OBS
+                                                            END OF HEADER
+> 2026 12 01 00 00  0.0000000  0  1
+G01  21234567.890
+> 2026 12 01 00 05  0.0000000  0  1
+G01  21234568.120
